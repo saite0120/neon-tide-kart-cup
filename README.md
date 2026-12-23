@@ -1,5 +1,11 @@
 # Neon Tide Kart Cup
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/saite0120/neon-tide-kart-cup/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/saite0120/neon-tide-kart-cup/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600)'s "Make the best kart racer game" bounty.
+
 An original browser kart racer on a sunset harbour island: 8 racers, 5 laps,
 drift boosts, item crates, a bubble shield, ink slicks, comet comebacks and
 one signposted dirt shortcut that trades grip for distance.
